@@ -360,5 +360,3 @@ AI_MODEL=nama-model
 ## 12. Lisensi
 
 Proyek ini dirilis di bawah lisensi [MIT](LICENSE). Dikembangkan untuk tujuan akademik sebagai bagian dari tugas akhir (UAS).
-#   A c a d C h e c k  
- 
