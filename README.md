@@ -251,103 +251,99 @@ resources/
 ---
 
 ## 9. Screenshot Aplikasi
-```
-> ![alt text](image.png)
-```
+
+![Beranda AcadCheck AI](image.png)
+
 ### Halaman Register
-```
-![alt text](image-2.png)
-```
+
+![Halaman register AcadCheck AI](image-2.png)
 
 ### Halaman Login
-```
-![alt text](image-1.png)
-```
+
+![Halaman login AcadCheck AI](image-1.png)
+
 > _Tampilan form autentikasi pengguna._
 
 ### Dashboard Pengguna
-```
-![alt text](image-3.png)
-```
+
+![Dashboard pengguna AcadCheck AI](image-3.png)
+
 > _Ringkasan aktivitas dokumen, distribusi status, dan dokumen terbaru._
 
 ### Manajemen Dokumen
-```
-![alt text](image-4.png)
-```
+
+![Manajemen dokumen AcadCheck AI](image-4.png)
+
 > _Library dokumen dengan filter, pencarian, dan status siklus hidup._
 
 ### Analisis AI
-```
-![alt text](image-5.png)
-```
+
+![Analisis AI AcadCheck AI](image-5.png)
+
 > _Hasil penilaian rubrik berbasis AI dengan skor per-aspek._
 
 ### Manajemen Upload Revisi
-```
-![alt text](image-7.png)
-```
-> _Upload fie yang sudah dilakukan revisi._
+
+![Upload revisi dokumen AcadCheck AI](image-7.png)
+
+> _Upload file yang sudah dilakukan revisi._
 
 ### Manajemen Versi
-```
-![alt text](image-6.png)
-```
+
+![Manajemen versi dokumen AcadCheck AI](image-6.png)
+
 > _Riwayat versi dokumen dan perbandingan side-by-side._
 
 ### Reviewer Comments & Response Letter
-```
-![alt text](image-8.png)
-```
-```
-![alt text](image-9.png)
-```
+
+![Reviewer comments AcadCheck AI](image-8.png)
+
+![Response letter AcadCheck AI](image-9.png)
 
 > _Tabel komentar reviewer, status penyelesaian, dan generasi respons AI._
 
 ### Rekomendasi Jurnal
-```
-![alt text](image-10.png)
-```
+
+![Rekomendasi jurnal AcadCheck AI](image-10.png)
+
 > _Daftar jurnal yang cocok dengan skor kelayakan._
 
 ### Dashboard Admin
-```
-![alt text](image-11.png)
-```
+
+![Dashboard admin AcadCheck AI](image-11.png)
+
 > _Pengawasan seluruh platform, manajemen pengguna, dan rubrik._
 
 ### Admin: Data User
-```
-![alt text](image-13.png)
-```
+
+![Data user admin AcadCheck AI](image-13.png)
+
 > _Kelola akses pengguna dan pantau jumlah dokumen setiap akun AcadCheck._
 
 ### Admin: Data Dokumen
-```
-![alt text](image-14.png)
-```
+
+![Data dokumen admin AcadCheck AI](image-14.png)
+
 > _Monitoring semua dokumen yang diunggah user, lengkap dengan status, skor terakhir, versi, dan tanggal upload._
 
 ### Admin: Data Rubrik
-```
-![alt text](image-15.png)
-```
+
+![Data rubrik admin AcadCheck AI](image-15.png)
+
 > _Kelola aspek penilaian, bobot, deskripsi, dan status aktif rubrik untuk artikel, proposal, dan laporan._
 
 ### Admin: Data Jurnal Database
-```
-![alt text](image-16.png)
-```
-```
-![alt text](image-17.png)
-```
+
+![Data jurnal admin AcadCheck AI](image-16.png)
+
+![Import jurnal admin AcadCheck AI](image-17.png)
+
 > _Import dan kurasi dataset jurnal SINTA sebelum digunakan untuk rekomendasi jurnal berbasis AI._
 
 ### Dokumentasi API (Swagger UI)
-```
-![alt text](image-12.png)
-```
+
+![Dokumentasi API Swagger UI AcadCheck AI](image-12.png)
+
 > _Dokumentasi OpenAPI 3.1 interaktif._
 
 ---
