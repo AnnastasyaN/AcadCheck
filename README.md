@@ -1,6 +1,8 @@
-# AcadCheck AI — Asisten Dokumen Akademik
+# 📄 AcadCheck AI — Web Service Analisis Dokumen Akademik
 
-**AcadCheck AI** adalah platform analisis dokumen akademik berbasis AI dan pelacakan revisi. Platform ini membantu mahasiswa, peneliti, dan akademisi mengevaluasi naskah, proposal, dan laporan melalui tinjauan berbasis rubrik yang didukung AI, perbandingan versi, pemetaan komentar reviewer, pembuatan response letter, serta rekomendasi jurnal.
+**AcadCheck AI** adalah platform **web service** (_RESTful API_) analisis dokumen akademik berbasis AI dan pelacakan revisi. Platform ini membantu mahasiswa, peneliti, dan akademisi mengevaluasi naskah, proposal, dan laporan melalui tinjauan berbasis rubrik yang didukung AI, perbandingan versi, pemetaan komentar reviewer, pembuatan response letter, serta rekomendasi jurnal.
+
+> 🎓 Proyek ini dikembangkan sebagai tugas **UAS** Mata Kuliah Layanan Web & Cloud Computing.
 
 ---
 
@@ -14,10 +16,13 @@
 - [6. Dokumentasi API](#6-dokumentasi-api)
 - [7. Arsitektur](#7-arsitektur)
 - [8. Struktur Database](#8-struktur-database)
-- [9. Instalasi](#9-instalasi)
-- [10. Testing](#10-testing)
-- [11. Konfigurasi AI Provider](#11-konfigurasi-ai-provider)
-- [12. Lisensi](#12-lisensi)
+- [9. Screenshot Aplikasi](#9-screenshot-aplikasi)
+- [10. Version Control](#10-version-control)
+- [11. Publikasi ke GitHub](#11-publikasi-ke-github)
+- [12. Instalasi](#12-instalasi)
+- [13. Testing](#13-testing)
+- [14. Konfigurasi AI Provider](#14-konfigurasi-ai-provider)
+- [15. Lisensi](#15-lisensi)
 
 ---
 
@@ -245,7 +250,200 @@ resources/
 
 ---
 
-## 9. Instalasi
+## 9. Screenshot Aplikasi
+```
+> ![alt text](image.png)
+```
+### Halaman Register
+```
+![alt text](image-2.png)
+```
+
+### Halaman Login
+```
+![alt text](image-1.png)
+```
+> _Tampilan form autentikasi pengguna._
+
+### Dashboard Pengguna
+```
+![alt text](image-3.png)
+```
+> _Ringkasan aktivitas dokumen, distribusi status, dan dokumen terbaru._
+
+### Manajemen Dokumen
+```
+![alt text](image-4.png)
+```
+> _Library dokumen dengan filter, pencarian, dan status siklus hidup._
+
+### Analisis AI
+```
+![alt text](image-5.png)
+```
+> _Hasil penilaian rubrik berbasis AI dengan skor per-aspek._
+
+### Manajemen Upload Revisi
+```
+![alt text](image-7.png)
+```
+> _Upload fie yang sudah dilakukan revisi._
+
+### Manajemen Versi
+```
+![alt text](image-6.png)
+```
+> _Riwayat versi dokumen dan perbandingan side-by-side._
+
+### Reviewer Comments & Response Letter
+```
+![alt text](image-8.png)
+```
+```
+![alt text](image-9.png)
+```
+
+> _Tabel komentar reviewer, status penyelesaian, dan generasi respons AI._
+
+### Rekomendasi Jurnal
+```
+![alt text](image-10.png)
+```
+> _Daftar jurnal yang cocok dengan skor kelayakan._
+
+### Dashboard Admin
+```
+![alt text](image-11.png)
+```
+> _Pengawasan seluruh platform, manajemen pengguna, dan rubrik._
+
+### Admin: Data User
+```
+![alt text](image-13.png)
+```
+> _Kelola akses pengguna dan pantau jumlah dokumen setiap akun AcadCheck._
+
+### Admin: Data Dokumen
+```
+![alt text](image-14.png)
+```
+> _Monitoring semua dokumen yang diunggah user, lengkap dengan status, skor terakhir, versi, dan tanggal upload._
+
+### Admin: Data Rubrik
+```
+![alt text](image-15.png)
+```
+> _Kelola aspek penilaian, bobot, deskripsi, dan status aktif rubrik untuk artikel, proposal, dan laporan._
+
+### Admin: Data Jurnal Database
+```
+![alt text](image-16.png)
+```
+```
+![alt text](image-17.png)
+```
+> _Import dan kurasi dataset jurnal SINTA sebelum digunakan untuk rekomendasi jurnal berbasis AI._
+
+### Dokumentasi API (Swagger UI)
+```
+![alt text](image-12.png)
+```
+> _Dokumentasi OpenAPI 3.1 interaktif._
+
+---
+
+## 10. Version Control
+
+Proyek ini menggunakan **Git** untuk version control dengan alur kerja sebagai berikut:
+
+### Riwayat Commit
+```bash
+15bb908 docs: add project development notes
+cf258b0 test: add feature and unit test suite
+64d2bb3 chore(storage): configure storage structure
+7ee774e style(ui): add application assets
+12a1acf docs(api): integrate API documentation
+fcc21dd feat(ui): implement reviewer mapping interface
+c25578c feat(admin): implement administration interface
+416ee6e feat(ui): implement document management interface
+3db01ca feat(ui): implement dashboard layout
+9652912 feat(journal): finalize journal database schema
+1948644 feat(reviewer): finalize reviewer mapping schema
+6b94bb9 feat(journal): implement recommendation engine
+...
+```
+
+Setiap perubahan dicatat secara bertahap menggunakan konvensi **Conventional Commits** (`feat:`, `fix:`, `docs:`, `chore:`, `test:`, `style:`).
+
+### Cara Mengecek Riwayat
+```bash
+# Lihat riwayat commit
+git log --oneline
+
+# Lihat detail perubahan
+git show <commit-hash>
+
+# Bandingkan dua versi
+git diff <commit-hash-1>..<commit-hash-2>
+```
+
+---
+
+## 11. Publikasi ke GitHub
+
+Ikuti langkah-langkah berikut untuk mengunggah proyek ini ke GitHub:
+
+### Prasyarat
+- Akun GitHub ([daftar di sini](https://github.com/signup))
+- Git sudah terinstal (cek dengan `git --version`)
+- Repositori GitHub sudah dibuat (kosong, tanpa README/.gitignore)
+
+### Langkah-Langkah
+
+```bash
+# 1. Inisialisasi repositori Git (jika belum ada)
+git init
+
+# 2. Tambahkan semua file ke staging
+git add .
+
+# 3. Buat commit pertama
+git commit -m "feat: initial commit AcadCheck AI"
+
+# 4. Hubungkan ke repositori remote GitHub
+git remote add origin https://github.com/<username>/<nama-repo>.git
+
+# 5. Rename branch utama ke main
+git branch -M main
+
+# 6. Push ke GitHub
+git push -u origin main
+```
+
+> **Catatan:** Ganti `<username>` dan `<nama-repo>` sesuai repositori GitHub Anda.
+
+### Setelah Push
+1. Buka halaman repositori di `https://github.com/<username>/<nama-repo>`
+2. README.md akan otomatis tampil di bagian bawah repositori
+3. Untuk menambahkan screenshot, upload file gambar ke repositori (bisa melalui GitHub UI atau git), lalu ganti path di bagian [Screenshot Aplikasi](#9-screenshot-aplikasi)
+
+### Tips File .gitignore
+`.gitignore` sudah dikonfigurasi untuk mengecualikan:
+```
+/node_modules
+/vendor
+.env
+/storage/framework/cache/data/*
+*.log
+.DS_Store
+Thumbs.db
+```
+
+Pastikan file `.env`** tidak pernah** masuk ke repositori karena berisi kredensial database dan API key.
+
+---
+
+## 12. Instalasi
 
 ### Prasyarat
 - PHP ^8.3
@@ -312,7 +510,7 @@ npm run dev
 
 ---
 
-## 10. Testing
+## 13. Testing
 
 ```bash
 # Jalankan semua test
@@ -332,7 +530,7 @@ php artisan test --coverage
 
 ---
 
-## 11. Konfigurasi AI Provider
+## 14. Konfigurasi AI Provider
 
 AcadCheck mendukung API kompatibel OpenAI. Konfigurasi melalui `.env`:
 
@@ -357,6 +555,6 @@ AI_MODEL=nama-model
 
 ---
 
-## 12. Lisensi
+## 15. Lisensi
 
 Proyek ini dirilis di bawah lisensi [MIT](LICENSE). Dikembangkan untuk tujuan akademik sebagai bagian dari tugas akhir (UAS).
